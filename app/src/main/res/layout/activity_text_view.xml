@@ -1,0 +1,157 @@
+<ScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <TextView
+            android:layout_width="100px"
+            android:layout_height="50px"
+            android:text="100px x 50px"
+            android:background="#FFCC80"/>
+
+        <TextView
+            android:layout_width="100dp"
+            android:layout_height="50dp"
+            android:text="100dp x 50dp"
+            android:background="#80CBC4"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="16sp"
+            android:textSize="16sp"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="24px"
+            android:textSize="24px"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="24dp"
+            android:textSize="24dp"/>
+
+        <FrameLayout
+            android:layout_width="250dp"
+            android:layout_height="100dp"
+            android:background="#DDDDDD">
+
+            <TextView
+                android:layout_width="100dp"
+                android:layout_height="50dp"
+                android:text="gravity center"
+                android:gravity="center"
+                android:background="#FFAB91"/>
+        </FrameLayout>
+
+        <FrameLayout
+            android:layout_width="250dp"
+            android:layout_height="100dp"
+            android:background="#DDDDDD">
+
+            <TextView
+                android:layout_width="100dp"
+                android:layout_height="50dp"
+                android:text="layout_gravity"
+                android:layout_gravity="bottom|end"
+                android:background="#90CAF9"/>
+        </FrameLayout>
+
+        <FrameLayout
+            android:layout_width="250dp"
+            android:layout_height="100dp"
+            android:background="#DDDDDD">
+
+            <TextView
+                android:layout_width="100dp"
+                android:layout_height="50dp"
+                android:text="Gravity Center"
+                android:gravity="center"
+                android:background="#FFCC80"/>
+        </FrameLayout>
+
+        <FrameLayout
+            android:layout_width="250dp"
+            android:layout_height="100dp"
+            android:background="#DDDDDD">
+
+            <TextView
+                android:layout_width="100dp"
+                android:layout_height="50dp"
+                android:text="Bottom End"
+                android:layout_gravity="bottom|end"
+                android:background="#80CBC4"/>
+        </FrameLayout>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="20dp padding"
+            android:padding="20dp"
+            android:background="#FFE082"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Left only"
+            android:paddingLeft="30dp"
+            android:background="#A5D6A7"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Top + Right"
+            android:paddingTop="20dp"
+            android:paddingRight="30dp"
+            android:background="#CE93D8"/>
+
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Bold"
+            android:textStyle="bold"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Italic"
+            android:textStyle="italic"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Bold Italic"
+            android:textStyle="bold|italic"/>
+
+        <TextView
+            android:layout_width="200dp"
+            android:layout_height="wrap_content"
+            android:maxLines="1"
+            android:ellipsize="end"
+            android:text="This is a very long text demonstrating end ellipsize behavior"/>
+
+        <TextView
+            android:layout_width="200dp"
+            android:layout_height="wrap_content"
+            android:maxLines="2"
+            android:ellipsize="middle"
+            android:text="This is a very long text demonstrating middle ellipsize behavior"/>
+
+        <TextView
+            android:layout_width="200dp"
+            android:layout_height="wrap_content"
+            android:ellipsize="start"
+            android:text="This is a very long text demonstrating start ellipsize behavior"
+            android:singleLine="true" />
+
+    </LinearLayout>
+
+</ScrollView>
