@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">My Application</string>
+    <string name="welcome_text">Hello User</string>
+    <string name="user_avatar_content_description">User avatar</string>
+    <string name="user_name">User first name</string>
+    <string name="user_email">test@test.com</string>
+    <string name="view_profile">View Profile</string>
+</resources>
